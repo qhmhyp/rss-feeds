@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kiro Changelog</title>
+    <link>https://kiro.dev/changelog</link>
+    <description>Stay up to date with the latest updates and improvements to Kiro</description>
+    <language>en-us</language>
+    <copyright>© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved. Subject to Site Terms: https://aws.amazon.com/terms/</copyright>
+    <lastBuildDate>Fri, 25 Dec 2026 19:33:15 GMT</lastBuildDate>
+    <atom:link href="https://kiro.dev/changelog/feed.rss" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Models: Claude Sonnet 5.6 Now Available</title>
+      <link>https://kiro.dev/changelog/models/sonnet-5-6</link>
+      <guid>https://kiro.dev/changelog/models/sonnet-5-6</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Models</category>
+      <description><![CDATA[Claude Sonnet 5.6 is now available with experimental support across the Kiro IDE, CLI, Crew, and Web for Pro, Pro+, Pro Max, and Power customers and Kiro Enterprise organizations in us-east-1 (N. Virginia). Use it for everyday coding: it is more capable than Sonnet 5.5 and more dependable on high-volume work. It has a 1M-token context window and a 1.3x credit multiplier. To load the latest model list, restart the IDE or CLI, run kirocrew restart for Crew, or refresh Web in your browser. Learn more ->]]></description>
+    </item>
+    <item>
+      <title>Crew: Approve Commands from One Card and Track Background Tasks</title>
+      <link>https://kiro.dev/changelog/crew/0-17</link>
+      <guid>https://kiro.dev/changelog/crew/0-17</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 GMT</pubDate>
+      <category>Crew</category>
+      <description><![CDATA[Kiro Crew 0.17.0 lets you read the whole command on one approval card and choose how long your trust lasts. It also keeps long tool calls in a Background tasks list, gives each chat its own browser window, compares more kinds of files in full, and runs Computer Use on Linux with nothing to download.]]></description>
+    </item>
+    <item>
+      <title>CLI: Arrange kmux Tabs and Panes by Asking Kiro</title>
+      <link>https://kiro.dev/changelog/cli/3-14</link>
+      <guid>https://kiro.dev/changelog/cli/3-14</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[{/ cspell:ignore kmux /}]]></description>
+    </item>
+    <item>
+      <title>IDE: Fewer Approve for Me Prompts and a Compaction Threshold</title>
+      <link>https://kiro.dev/changelog/ide/1-7-76</link>
+      <guid>https://kiro.dev/changelog/ide/1-7-76</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IDE</category>
+      <description><![CDATA[This release brings fewer approval prompts in Approve for me and a setting that chooses when Kiro compacts a conversation. It also keeps your own MCP servers stopped in untrusted workspaces, adds more control over Hooks, workflows, and Skills, and fixes issues with the sandbox, MCP servers, and custom agents.]]></description>
+    </item>
+    <item>
+      <title>CLI: Approve for Me Limits and Smoother Fullscreen over SSH</title>
+      <link>https://kiro.dev/changelog/cli/3-13</link>
+      <guid>https://kiro.dev/changelog/cli/3-13</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[{/ cspell:ignore kmux /}]]></description>
+    </item>
+    <item>
+      <title>Extensions: Tab Autocomplete Retired and Go and Rust Indexing Fixes</title>
+      <link>https://kiro.dev/changelog/extensions/1-7-54</link>
+      <guid>https://kiro.dev/changelog/extensions/1-7-54</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Extensions</category>
+      <description><![CDATA[This release retires Tab Autocomplete in Kiro for VS Code. It also fixes recipe tabs that couldn't load workflow recipes with include nodes, code indexing for Go and Rust, and Kiro tabs that reopen after an update.]]></description>
+    </item>
+    <item>
+      <title>General: Memories and Multiple Kiro Profiles</title>
+      <link>https://kiro.dev/changelog/general/memory-and-multiple-profiles</link>
+      <guid>https://kiro.dev/changelog/general/memory-and-multiple-profiles</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>General</category>
+      <description><![CDATA[Documentation update: if you use more than one Kiro profile on the same device, memories stored on that device can be used under another profile and uploaded to that profile's memory store in the Kiro cloud, which can be in an AWS Region different from the Region where they were originally created. Learn more ->]]></description>
+    </item>
+    <item>
+      <title>Crew: Give Each Bot a Soul and Hold Notifications</title>
+      <link>https://kiro.dev/changelog/crew/0-16</link>
+      <guid>https://kiro.dev/changelog/crew/0-16</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 GMT</pubDate>
+      <category>Crew</category>
+      <description><![CDATA[{/ cspell:ignore WakaTime weixin worktrees /}]]></description>
+    </item>
+    <item>
+      <title>CLI: Run Sessions Side by Side in kmux and Choose Themes</title>
+      <link>https://kiro.dev/changelog/cli/3-12</link>
+      <guid>https://kiro.dev/changelog/cli/3-12</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[{/ cspell:ignore kmux /}]]></description>
+    </item>
+    <item>
+      <title>IDE: Tab Autocomplete Retired and Remote SSH Fixes for Linux Hosts</title>
+      <link>https://kiro.dev/changelog/ide/1-7-54</link>
+      <guid>https://kiro.dev/changelog/ide/1-7-54</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IDE</category>
+      <description><![CDATA[This release retires Tab Autocomplete in the Kiro IDE. It also fixes Remote SSH on RHEL 8 and Debian 10 hosts, workflow recipes that use include nodes, and code indexing for Go and Rust.]]></description>
+    </item>
+    <item>
+      <title>CLI: MCP App Views in Your Browser</title>
+      <link>https://kiro.dev/changelog/cli/3-11-1</link>
+      <guid>https://kiro.dev/changelog/cli/3-11-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[This release adds MCP App views, so you can open a tool's own interface in your browser from a V3 session. It also shows hook messages in chat, keeps credentials out of kiro-cli diagnostic and kiro-cli issue, and fixes database lock errors, CPU load on Linux, and detached servers that stopped with the session.]]></description>
+    </item>
+    <item>
+      <title>CLI 3.11.1: Organization Sign-In Without a Browser and Untrusted Headless Runs</title>
+      <link>https://kiro.dev/changelog/cli/3-11#patch-3-11-1</link>
+      <guid>https://kiro.dev/changelog/cli/3-11#patch-3-11-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[MCP App Views in Your Browser. Learn more ->]]></description>
+    </item>
+    <item>
+      <title>CLI: Organization Sign-In Without a Browser and Untrusted Headless Runs</title>
+      <link>https://kiro.dev/changelog/cli/3-11</link>
+      <guid>https://kiro.dev/changelog/cli/3-11</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[This release adds sign-in through your organization's identity provider on machines with no browser, and headless chats that skip a folder's own configuration. It also applies your sandbox settings to ACP clients and fixes transcript, typing, clipboard, and Windows shell issues.]]></description>
+    </item>
+    <item>
+      <title>Extensions: Use Kiro in Remote Windows and See Every Memory</title>
+      <link>https://kiro.dev/changelog/extensions/1-7-43</link>
+      <guid>https://kiro.dev/changelog/extensions/1-7-43</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Extensions</category>
+      <description><![CDATA[This release brings Kiro to Remote - SSH, WSL, and dev container windows, and lists every memory in the Memories view. It also adds time limits for MCP tool calls, a setting to turn off steering size warnings, and fixes for MCP servers, spec tasks, and the sandbox.]]></description>
+    </item>
+    <item>
+      <title>IDE: Reopen Folders in Dev Containers and See Every Memory</title>
+      <link>https://kiro.dev/changelog/ide/1-7-43</link>
+      <guid>https://kiro.dev/changelog/ide/1-7-43</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IDE</category>
+      <description><![CDATA[This release adds a Reopen in Container offer that appears as soon as a folder gets a dev container configuration, and lists every memory in the Memories view. It also adds time limits for MCP tool calls, a setting to turn off steering size warnings, and fixes for MCP servers, spec tasks, and the sandbox.]]></description>
+    </item>
+    <item>
+      <title>Models: Claude Fable 5.2, Grok 4.7, GPT 6 Luna, and GPT 6.2 Astra Move to Active</title>
+      <link>https://kiro.dev/changelog/models/fable-5-2-grok-4-7-gpt-6-active</link>
+      <guid>https://kiro.dev/changelog/models/fable-5-2-grok-4-7-gpt-6-active</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Models</category>
+      <description><![CDATA[Claude Fable 5.2, Grok 4.7, GPT 6 Luna, and GPT 6.2 Astra move from Experimental to Active, with full Kiro support for production work. Fable 5.2, GPT 6 Luna, and GPT 6.2 Astra remain available only to Kiro Enterprise organizations. Access to these three models remains limited, so they may not appear for every Kiro Enterprise organization. Grok 4.7 remains available for Pro, Pro+, Pro Max, and Power customers. Regions, surfaces, context windows, credit multipliers, and inference scopes also remain unchanged.]]></description>
+    </item>
+    <item>
+      <title>CLI: Hook Findings for the Model and Parallel Subagents</title>
+      <link>https://kiro.dev/changelog/cli/3-10-3</link>
+      <guid>https://kiro.dev/changelog/cli/3-10-3</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[This release lets postToolUse hooks send findings back to the model and runs consecutive subagent calls at the same time. It also refuses recursive deletes of your root or home folder, warns when always-on steering is too large, and fixes stopped turns, sign-in errors, and Windows background updates.]]></description>
+    </item>
+    <item>
+      <title>CLI 3.10.3: Live Terminal Cards and Mouse Control in Fullscreen</title>
+      <link>https://kiro.dev/changelog/cli/3-10#patch-3-10-3</link>
+      <guid>https://kiro.dev/changelog/cli/3-10#patch-3-10-3</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[Hook Findings for the Model and Parallel Subagents. Learn more ->]]></description>
+    </item>
+    <item>
+      <title>Models: Grok 4.7, GPT 6 Luna, and GPT 6.2 Astra Now Available on EU Profiles</title>
+      <link>https://kiro.dev/changelog/models/grok-4-7-gpt-6-eu</link>
+      <guid>https://kiro.dev/changelog/models/grok-4-7-gpt-6-eu</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:00 GMT</pubDate>
+      <category>Models</category>
+      <description><![CDATA[Grok 4.7, GPT 6 Luna, and GPT 6.2 Astra are now available to Kiro Enterprise organizations with a Kiro profile in eu-central-1 (Frankfurt), extending support beyond us-east-1 (N. Virginia). On an EU profile, each model is opt-in: an administrator turns on model governance and approves it before users can select it.]]></description>
+    </item>
+    <item>
+      <title>Crew: Stream Crew API Events and Run More Harnesses on Windows</title>
+      <link>https://kiro.dev/changelog/crew/0-15</link>
+      <guid>https://kiro.dev/changelog/crew/0-15</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+      <category>Crew</category>
+      <description><![CDATA[{/ cspell:ignore WakaTime Feishu worktree /}]]></description>
+    </item>
+    <item>
+      <title>Extensions: Review Memories Before Importing</title>
+      <link>https://kiro.dev/changelog/extensions/1-7-25</link>
+      <guid>https://kiro.dev/changelog/extensions/1-7-25</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Extensions</category>
+      <description><![CDATA[This release adds a review step for memory imports. It also warns when always-included steering is too large, explains why Approve for me hands an action back, and makes Kiro check recursive deletes before they run.]]></description>
+    </item>
+    <item>
+      <title>IDE: Give Feedback from Kiro and Review Memories Before Importing</title>
+      <link>https://kiro.dev/changelog/ide/1-7-25</link>
+      <guid>https://kiro.dev/changelog/ide/1-7-25</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IDE</category>
+      <description><![CDATA[This release adds a Give Feedback form and a review step for memory imports. It also warns when always-included steering is too large, explains why Approve for me hands an action back, and makes Kiro check recursive deletes before they run.]]></description>
+    </item>
+    <item>
+      <title>CLI: Steering Size Warnings and Quicker Typed Text</title>
+      <link>https://kiro.dev/changelog/cli/3-10-2</link>
+      <guid>https://kiro.dev/changelog/cli/3-10-2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[This release marks oversized steering files in /context show and shows typed text sooner at the end of the prompt. It also has kiro-cli crew download the Kiro Crew installer itself over HTTPS, and fixes Windows clipboard and startup, sign-in, /settings, mouse, and shell command issues.]]></description>
+    </item>
+    <item>
+      <title>Extensions: Organize Chat Sessions and Sign In to More MCP Servers</title>
+      <link>https://kiro.dev/changelog/extensions/1-7-2</link>
+      <guid>https://kiro.dev/changelog/extensions/1-7-2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Extensions</category>
+      <description><![CDATA[This release lets you reorder chat session tabs and rename sessions from the Kiro Sessions view. It also asks before commands that set variables, lets MCP servers that need a client secret sign in, and shows skills that MCP servers serve.]]></description>
+    </item>
+    <item>
+      <title>CLI 3.10.2: Live Terminal Cards and Mouse Control in Fullscreen</title>
+      <link>https://kiro.dev/changelog/cli/3-10#patch-3-10-2</link>
+      <guid>https://kiro.dev/changelog/cli/3-10#patch-3-10-2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CLI</category>
+      <description><![CDATA[Steering Size Warnings and Quicker Typed Text. Learn more ->]]></description>
+    </item>
+  </channel>
+</rss>

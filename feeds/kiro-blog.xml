@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kiro Blog</title>
+    <link>https://kiro.dev/blog</link>
+    <description>News, tutorials, updates from the Kiro team</description>
+    <language>en-us</language>
+    <copyright>© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved. Subject to Site Terms: https://aws.amazon.com/terms/</copyright>
+    <lastBuildDate>Fri, 25 Dec 2026 19:33:13 GMT</lastBuildDate>
+    <atom:link href="https://kiro.dev/blog/feed.rss" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Sign in once to access multiple MCP servers in Kiro</title>
+      <link>https://kiro.dev/blog/one-sign-in-mcp-servers</link>
+      <guid>https://kiro.dev/blog/one-sign-in-mcp-servers</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 GMT</pubDate>
+      <description><![CDATA[You’re investigating a failed deployment. You ask Kiro to pull up the incident in your issue tracker, inspect the deployment in your cloud environment, and find the relevant runbook in your team’s knowledge base. Model Context Protocol (MCP) servers connect Kiro to these applications and systems, giving it access to the tools and data you need from your IDE or CLI.]]></description>
+    </item>
+    <item>
+      <title>Finding hidden defects in the benchmarks we use to evaluate Kiro</title>
+      <link>https://kiro.dev/blog/hidden-defect-benchmarks</link>
+      <guid>https://kiro.dev/blog/hidden-defect-benchmarks</guid>
+      <pubDate>Fri, 18 Dec 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[A benchmark task pairs a coding problem with a grader that checks the agent’s work. A defective task still returns a normal-looking score. This post describes how we detect and repair such tasks.]]></description>
+    </item>
+    <item>
+      <title>Approve for me: balancing safety and autonomy</title>
+      <link>https://kiro.dev/blog/balancing-safety-autonomy</link>
+      <guid>https://kiro.dev/blog/balancing-safety-autonomy</guid>
+      <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+      <description><![CDATA[How Kiro decides which actions run, which get blocked, and which come back to you]]></description>
+    </item>
+    <item>
+      <title>Introducing the validation agent in Kiro</title>
+      <link>https://kiro.dev/blog/validation-agent</link>
+      <guid>https://kiro.dev/blog/validation-agent</guid>
+      <pubDate>Thu, 17 Dec 2026 21:31:00 GMT</pubDate>
+      <description><![CDATA[Kiro now includes a validation agent that checks the coding agent’s work against everything you asked for. Coding agents are good at writing code that runs, but the harder part is making sure the agent properly captures all aspects of your request. When a request has several parts, coding agents often get most of them right but might drop or half-finish the rest.]]></description>
+    </item>
+    <item>
+      <title>Claude Fable 5.2 now available in Kiro</title>
+      <link>https://kiro.dev/blog/fable-5-2</link>
+      <guid>https://kiro.dev/blog/fable-5-2</guid>
+      <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
+      <description><![CDATA[Providing flagship model choice is a core part of how we build Kiro, and Claude Fable 5.2 is now available in Kiro. It’s Anthropic’s most capable generally available model for technical work, built for long, ambiguous, multi-step agentic sessions where it checks its own work along the way. That makes it a natural complement to Kiro’s spec-driven workflow.]]></description>
+    </item>
+    <item>
+      <title>Introducing kmux and themes in Kiro CLI</title>
+      <link>https://kiro.dev/blog/kmux-and-themes</link>
+      <guid>https://kiro.dev/blog/kmux-and-themes</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[You start the day with one Kiro CLI session fixing a failing test. By lunch, you have four. One is refactoring a module, one is writing docs, one is reviewing a teammate’s code, and one has been waiting a few minutes for your approval. You only find out when you click on its tab. In most terminals, every tab looks the same whether a session is busy, finished or waiting, so the more sessions you run, the more time you spend checking on them.]]></description>
+    </item>
+    <item>
+      <title>Kiro memory evals: improving real-world agent performance while saving tokens</title>
+      <link>https://kiro.dev/blog/memory-evals</link>
+      <guid>https://kiro.dev/blog/memory-evals</guid>
+      <pubDate>Wed, 16 Dec 2026 18:05:00 GMT</pubDate>
+      <description><![CDATA[Kiro recently launched memory in the IDE and CLI. With memory synced across clients, Kiro now remembers how you like to work, a repo’s commands and conventions, your corrections, what it learned while debugging, and the approaches you have already ruled out, and it brings that context into later sessions (see the memory docs). Knowing whether memory works is not straightforward, and it matters because a memory shapes every later session it is loaded into. A good memory saves the user from repeating a correction. A wrong or stale one repeats the same mistake until someone notices, and every memory adds cost. Benchmarks for agent memory exist, but they don’t always reflect real user needs and live traffic. In this post, we describe the evaluation framework we built for Kiro memory, and how each eval picks up where the previous one leaves off.]]></description>
+    </item>
+    <item>
+      <title>Training small decision models you can trust</title>
+      <link>https://kiro.dev/blog/small-decision-models</link>
+      <guid>https://kiro.dev/blog/small-decision-models</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[A high benchmark score can come from a shortcut instead of skill. Here is how we train Kiro’s small decision models, and how we tell the two apart.]]></description>
+    </item>
+    <item>
+      <title>Amazon Ergo is now available in Kiro</title>
+      <link>https://kiro.dev/blog/ergo</link>
+      <guid>https://kiro.dev/blog/ergo</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+      <description><![CDATA[Amazon Ergo is a new frontier open-weights model for software engineering and agentic workflows, and it’s now rolling out in Kiro as an experimental model for paying customers. Model choice has always been part of how we build Kiro. You pick the model that fits each task on capability, speed and cost, and Kiro keeps the rest of your workflow steady with the same specs, steering and checks, whichever model is doing the building. Ergo adds a fast and cost-effective open-weights option to that lineup, quick enough for interactive work and affordable enough to put a team of agents on a hard problem.]]></description>
+    </item>
+    <item>
+      <title>Shared Kiro Crew: one AI agent workspace for your whole team</title>
+      <link>https://kiro.dev/blog/crew-for-teams</link>
+      <guid>https://kiro.dev/blog/crew-for-teams</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description><![CDATA[Your team can now share one crew with the same memory, skills, and schedules. A correction one developer makes becomes a skill the crew uses for everyone, so teammates don’t start from a blank slate.]]></description>
+    </item>
+    <item>
+      <title>Kiro enterprise management offers policy-as-code governance and OpenTelemetry</title>
+      <link>https://kiro.dev/blog/enterprise-management</link>
+      <guid>https://kiro.dev/blog/enterprise-management</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description><![CDATA[Organizations can now expand agent autonomy as trust grows, while keeping quality, cost, and security in check.]]></description>
+    </item>
+    <item>
+      <title>Your memories now carry across Kiro and into Kiro Crew</title>
+      <link>https://kiro.dev/blog/memory</link>
+      <guid>https://kiro.dev/blog/memory</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <description><![CDATA[In October, we brought memory to Kiro IDE and CLI so Kiro keeps the preferences, conventions, and lessons that come up while you work together. A debugging session leaves Kiro knowing how to test your service. A review comment shapes how Kiro writes the next change. You don’t relitigate an approach you already ruled out, and changes come back scoped the way you like them.]]></description>
+    </item>
+    <item>
+      <title>Benchmarking coding agents on the work developers bring to Kiro</title>
+      <link>https://kiro.dev/blog/kirobench</link>
+      <guid>https://kiro.dev/blog/kirobench</guid>
+      <pubDate>Thu, 26 Nov 2026 02:30:00 GMT</pubDate>
+      <description><![CDATA[Developers use Kiro for everything from a quick question to work that spans many files and many rounds of conversation: adding a feature, tracking down a bug in an unfamiliar codebase, or getting a project to build. We needed a way to measure agents across all of these use cases, so that we could build an agent that meets developers’ needs in real workflows.]]></description>
+    </item>
+    <item>
+      <title>Building a software factory around human attention</title>
+      <link>https://kiro.dev/blog/software-factory-human-attention</link>
+      <guid>https://kiro.dev/blog/software-factory-human-attention</guid>
+      <pubDate>Wed, 25 Nov 2026 20:01:00 GMT</pubDate>
+      <description><![CDATA[Our journey to automate with agents started with one agent on one task in someone’s session. Now we’re moving toward agents working autonomously across the whole software development lifecycle, from triage and exploration through design, implementation, release and monitoring. Many teams building with agents are heading the same way, and people have started calling where it leads a software factory. There’s no settled definition, and no single setup fits every team. The bottlenecks they hit are much the same, though, so we’re sharing ours.]]></description>
+    </item>
+    <item>
+      <title>How to use a coding agent in an unfamiliar codebase</title>
+      <link>https://kiro.dev/blog/unfamiliar-codebase</link>
+      <guid>https://kiro.dev/blog/unfamiliar-codebase</guid>
+      <pubDate>Wed, 25 Nov 2026 20:00:00 GMT</pubDate>
+      <description><![CDATA[Your first ticket on a new team is to send an email when an invoice payment fails. Sounds small. The repository is three years old, runs to more than 200 files, and none of it is yours. Before you can write the handler you need to find where billing events enter the system, and work out how retries avoid sending the same customer two emails.]]></description>
+    </item>
+    <item>
+      <title>Your agents run for days: now Kiro CLI keeps up</title>
+      <link>https://kiro.dev/blog/agents-run-for-days</link>
+      <guid>https://kiro.dev/blog/agents-run-for-days</guid>
+      <pubDate>Mon, 23 Nov 2026 18:00:00 GMT</pubDate>
+      <description><![CDATA[I spend a lot of my day as a developer working with CLI agents.]]></description>
+    </item>
+    <item>
+      <title>Kiro cloud sessions now reach private networks</title>
+      <link>https://kiro.dev/blog/private-networks</link>
+      <guid>https://kiro.dev/blog/private-networks</guid>
+      <pubDate>Fri, 20 Nov 2026 21:01:00 GMT</pubDate>
+      <description><![CDATA[Kiro cloud sessions can now attach to a VPC that your admin configures. Until now, a cloud session could reach the public internet and Kiro’s own services, but nothing inside your private network, so an agent could not install from an internal package mirror, run integration tests against a database with no public address, or call a build server that only answers from inside your perimeter. Starting today, an admin registers a VPC once, every cloud session created afterward joins it automatically, and your own network decides what those sessions can reach. You also control the agent’s internet access because everything except Kiro’s own traffic leaves through your VPC. VPC connections are available on Enterprise plans for IAM Identity Center profiles.]]></description>
+    </item>
+    <item>
+      <title>Remote workspaces bring the IDE to where your code and compute already live</title>
+      <link>https://kiro.dev/blog/remote-workspaces</link>
+      <guid>https://kiro.dev/blog/remote-workspaces</guid>
+      <pubDate>Fri, 20 Nov 2026 21:00:00 GMT</pubDate>
+      <description><![CDATA[The workspace no longer has to live directly on your laptop. Starting today, Kiro IDE opens Kiro cloud sessions, runs inside a dev container locally or on a remote host, and connects to machines your team already owns. Wherever the work runs, the full IDE comes with it, so editing files and running terminal commands work the same way they do locally.]]></description>
+    </item>
+    <item>
+      <title>Introducing Kiro for VS Code</title>
+      <link>https://kiro.dev/blog/kiro-for-vs-code</link>
+      <guid>https://kiro.dev/blog/kiro-for-vs-code</guid>
+      <pubDate>Fri, 20 Nov 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[Today, we’re launching Kiro for VS Code, generally available on macOS, Windows, and Linux. Install it from the VS Code Marketplace or Open VSX, sign in, and build with the Kiro agent without leaving the editor you already use. It works with every Kiro plan, with no change to your plan or billing.]]></description>
+    </item>
+    <item>
+      <title>Introducing conductor mode in Kiro Crew</title>
+      <link>https://kiro.dev/blog/conductor-mode</link>
+      <guid>https://kiro.dev/blog/conductor-mode</guid>
+      <pubDate>Fri, 20 Nov 2026 03:00:00 GMT</pubDate>
+      <description><![CDATA[As the engineering team for Kiro Crew, working with AI agents lets us develop different parts of a feature in parallel. We start with a plan, then refine the requirements as we review prototypes and test the experience. Recently we have been developing a new feature to add the ability for an agent to drive a browser window, which we’ll refer to as browser usage. Those refinements during our own testing expanded its capabilities to include more browser controls, a live view in chat, and a testing function for finished work.]]></description>
+    </item>
+    <item>
+      <title>Lessons learned from one million evaluations</title>
+      <link>https://kiro.dev/blog/1m-evals-lessons</link>
+      <guid>https://kiro.dev/blog/1m-evals-lessons</guid>
+      <pubDate>Tue, 17 Nov 2026 20:30:00 GMT</pubDate>
+      <description><![CDATA[Evals for a coding agent usually start as a fixed set of tasks scored with a binary pass rate and selected based on what is publicly available. That can work in some cases, but several issues can arise that make this evaluation approach unhelpful. First, as agents and models improve, the pass rate on the fixed set rises, and often the remaining pass rate gaps are due to noise in the benchmark as much as agent and model performance. We call this saturation of a benchmark, and when it happens, the benchmark no longer measures the intended signal. We saw this recently when we added a new model to Kiro. On Terminal Bench 2.1, the pass rate matched our expectations. We knew that Terminal Bench 2.1 was approaching saturation, but assumed that its pass rate would still measure large regression risks. Then we started to hear anecdotes from internal test users that the experience with the new model was worse than with other models. When we took a closer look, we saw that despite the reasonable pass rate, there were tools failing on 40% of their calls because the tool description that had worked for other models caused the new model to call the tools with invalid inputs.]]></description>
+    </item>
+    <item>
+      <title>Grok 4.7 is now available in Kiro</title>
+      <link>https://kiro.dev/blog/grok-4-7</link>
+      <guid>https://kiro.dev/blog/grok-4-7</guid>
+      <pubDate>Thu, 12 Nov 2026 22:30:00 GMT</pubDate>
+      <description><![CDATA[Model choice is a core part of how we build Kiro. With Grok 4.7, Kiro now supports models from Anthropic, OpenAI, SpaceXSI, and leading open weight providers, all in one place. A diverse lineup lets you pick for capability, speed, and cost on each task, and keeps your workflow steady as the frontier keeps moving.]]></description>
+    </item>
+    <item>
+      <title>Introducing Kiro for Android</title>
+      <link>https://kiro.dev/blog/android</link>
+      <guid>https://kiro.dev/blog/android</guid>
+      <pubDate>Thu, 12 Nov 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[Kiro for Android is now available on Google Play.]]></description>
+    </item>
+    <item>
+      <title>Introducing “Approve for me” in Kiro</title>
+      <link>https://kiro.dev/blog/introducing-approve-for-me</link>
+      <guid>https://kiro.dev/blog/introducing-approve-for-me</guid>
+      <pubDate>Tue, 10 Nov 2026 17:00:00 GMT</pubDate>
+      <description><![CDATA[Today we’re launching “Approve for me” in Kiro IDE, Kiro CLI, and Kiro Web. You no longer have to choose between approving every action, setting up your own custom permission rules, or turning approvals off. With Approve for me enabled, for actions your rules don’t cover, Kiro runs an LLM review, which currently uses an Anthropic model. Based on the review, Kiro auto-approves the routine ones, blocks ones it judges unsafe, and asks you when it isn’t sure.]]></description>
+    </item>
+    <item>
+      <title>How Kiro Auto uses model cascading to match the model to the work</title>
+      <link>https://kiro.dev/blog/model-cascade</link>
+      <guid>https://kiro.dev/blog/model-cascade</guid>
+      <pubDate>Fri, 06 Nov 2026 18:30:00 GMT</pubDate>
+      <description><![CDATA[TL;DR. Behind the scenes, Auto uses model cascading. Every session starts on an initial model, an independent check reviews the work in the background, and Auto hands the session to a more capable model when the work calls for it. In an internal evaluation on DeepSWE v1.1, the cascade performed nearly as well as the more capable model on its own, and about four in five tasks finished without a handoff.]]></description>
+    </item>
+  </channel>
+</rss>
